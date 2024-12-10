@@ -41,9 +41,12 @@ Discord is a communication platform that allows users to create servers for text
 Discord voice chat is a real-time communication feature that allows users to talk with others in dedicated voice channels. It’s commonly used for gaming, team collaboration, and social interactions, offering high-quality audio, push-to-talk options, and noise suppression. Users can join or leave channels freely and also share screens or videos while chatting.
 
 # Test your Mic
-1. Navigate to User Settings ([Figure 2](#Figure-2-User-Settings))
-2. Click on Voice & Video ([Figure 3](#Figure-3-User-Settings))
+1. Navigate to **User Settings** ([Figure 2](#Figure-2-User-Settings))
+2. Click on **Voice & Video** ([Figure 3](#Figure-3-User-Settings))
 # Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
+1. Click Let's Check and start speaking. Press Stop Testing to end your mic test.
+### Figure 5: Mic Test
+![image](https://github.com/user-attachments/assets/40ab6b72-d8dd-4494-ab7d-f0eb45269eaf)
 
 # Join a Voice Channel
 
