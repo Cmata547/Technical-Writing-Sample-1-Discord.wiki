@@ -46,7 +46,7 @@ Discord voice chat is a real-time communication feature that allows users to tal
 # Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
 1. Click Let's Check and start speaking. Press Stop Testing to end your mic test.
 ### Figure 5: Mic Test
-![image](https://github.com/user-attachments/assets/40ab6b72-d8dd-4494-ab7d-f0eb45269eaf)
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Discord_CEuoogpt14.gif)
 
 # Join a Voice Channel
 
