@@ -15,10 +15,10 @@ _Read time: 5 minutes_
 
 
 # What is Discord?
-
+Discord is a communication platform that allows users to create servers for text, voice, and video chats, catering to communities, friends, and teams. It’s widely popular among gamers but also supports diverse groups like study communities, businesses, and hobbyists.
+# How to Setup your Mic and Speakers?
 # What is Discord Voice Chat?
 
-# How to Setup your Mic and Speakers?
 
 # Test your Mic
 
