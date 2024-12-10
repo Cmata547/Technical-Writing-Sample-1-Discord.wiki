@@ -32,7 +32,12 @@ Discord is a communication platform that allows users to create servers for text
 ### Figure 3: User Settings
 ![image](https://github.com/user-attachments/assets/e104135d-76b7-489e-b23a-4ef1a6c4b9b4)
 
-3. Select your Input Device (Mic) from the Input Device dropdown menu ([Figure 4](https://github.com/melodyplan/wiki_page_example/wiki/Voice-Chat-on-Discord:-A-Quick-Start-Guide#figure-4-inputoutput-device-settings)).
+3. Select your Input Device (Mic) from the Input Device dropdown menu ([Figure 4](#figure-4-input-output-device-settings))
+4. Select your Output Device (Speakers) from the Output Device dropdown menu ([Figure 4](#figure-4-input-output-device-settings))
+### Figure 4 Input Output Device Settings
+![Input/Output Device Settings](https://github.com/user-attachments/assets/5fa763c4-dfe3-4156-9b54-f0c835f7db5a)
+
+
  
 # What is Discord Voice Chat?
 Discord voice chat is a real-time communication feature that allows users to talk with others in dedicated voice channels. It’s commonly used for gaming, team collaboration, and social interactions, offering high-quality audio, push-to-talk options, and noise suppression. Users can join or leave channels freely and also share screens or video while chatting.
