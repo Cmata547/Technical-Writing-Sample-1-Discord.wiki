@@ -97,6 +97,14 @@ Choose one of the options below to activate automatically while you speak or act
 # Join a Voice Channel
 To join a voice channel you have to be part of a Discord server with a voice channel you have access to. Learn how to join servers [here](https://support.discord.com/hc/en-us/articles/360034842871-How-do-I-join-a-Server). Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
 
+1. Click a channel with a speaker icon.
+2. Chat!
+3. Click Disconnect to leave the channel.
+
+### Figure 12: Location of disconnect button.
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/13.png)
+
 # Additional Quick Toggles
 
-
+### Locations of quick toggles to mute/unmute and deafen/unsafen
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/14.png)
