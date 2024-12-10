@@ -29,7 +29,7 @@ Discord is a communication platform that allows users to create servers for text
 
 
 # What is Discord Voice Chat?
-
+Discord voice chat is a real-time communication feature that allows users to talk with others in dedicated voice channels. It’s commonly used for gaming, team collaboration, and social interactions, offering high-quality audio, push-to-talk options, and noise suppression. Users can join or leave channels freely and also share screens or video while chatting.
 
 
 
