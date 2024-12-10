@@ -106,5 +106,7 @@ To join a voice channel you have to be part of a Discord server with a voice cha
 
 # Additional Quick Toggles
 
-### Locations of quick toggles to mute/unmute and deafen/unsafen
+### Figure 13: Locations of quick toggles to mute/unmute and deafen/unsafen
 ![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/14.png)
+
+> _Disclaimer: This is example software documentation and help content on GitHub Wiki for Cristhofer's technical writing portfolio._
