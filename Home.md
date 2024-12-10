@@ -50,7 +50,7 @@ Discord voice chat is a real-time communication feature that allows users to tal
 After you speak, your voice will be played back to you through your selected output device.
 
 4. Adjust your Input Volume (mic volume) and Output Volume (speaker volume) as necessary.
-### Figure 6. Volume Adjustment.
+### Figure 6: Volume Adjustment.
 ![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Volume.png)
 
 # Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
@@ -67,8 +67,11 @@ Choose one of the options below to activate automatically while you speak or act
 2. Click on **Voice & Video** ([Figure 3](#Figure-3-User-Settings))
 3. Select **Voice Activity** under Input Mode
 
+### Figure 7: Voice Activity
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Voice%20Activity.png)
 
-
+4. Ensure your mic is turned on.
+5. Speak into your mic to test input sensitivity (mic sensitivity).
 
 # Additional Quick Toggles
 
