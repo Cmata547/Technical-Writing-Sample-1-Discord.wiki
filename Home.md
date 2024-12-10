@@ -27,7 +27,10 @@ Discord is a communication platform that allows users to create servers for text
 [Figure 2 User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
 ![User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
 
+2. Click on **Voice & Video**
 
+![image](https://github.com/user-attachments/assets/e104135d-76b7-489e-b23a-4ef1a6c4b9b4)
+ 
 # What is Discord Voice Chat?
 Discord voice chat is a real-time communication feature that allows users to talk with others in dedicated voice channels. It’s commonly used for gaming, team collaboration, and social interactions, offering high-quality audio, push-to-talk options, and noise suppression. Users can join or leave channels freely and also share screens or video while chatting.
 
