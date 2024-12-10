@@ -25,12 +25,14 @@ Discord is a communication platform that allows users to create servers for text
 # How to Setup Your Mic and Speakers?
 
 1. Navigate to **User Settings**
-### Figure 2 User Settings
+### Figure 2: User Settings
 ![User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
 
 2. Click on **Voice & Video**
-
+### Figure 3: User Settings
 ![image](https://github.com/user-attachments/assets/e104135d-76b7-489e-b23a-4ef1a6c4b9b4)
+
+3. Select your Input Device (Mic) from the Input Device dropdown menu ([Figure 4](https://github.com/melodyplan/wiki_page_example/wiki/Voice-Chat-on-Discord:-A-Quick-Start-Guide#figure-4-inputoutput-device-settings)).
  
 # What is Discord Voice Chat?
 Discord voice chat is a real-time communication feature that allows users to talk with others in dedicated voice channels. It’s commonly used for gaming, team collaboration, and social interactions, offering high-quality audio, push-to-talk options, and noise suppression. Users can join or leave channels freely and also share screens or video while chatting.
