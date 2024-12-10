@@ -43,10 +43,17 @@ Discord voice chat is a real-time communication feature that allows users to tal
 # Test your Mic
 1. Navigate to **User Settings** ([Figure 2](#Figure-2-User-Settings))
 2. Click on **Voice & Video** ([Figure 3](#Figure-3-User-Settings))
-# Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
-1. Click Let's Check and start speaking. Press Stop Testing to end your mic test.
+3. Click Let's Check and start speaking. Press Stop Testing to end your mic test.
 ### Figure 5: Mic Test
 ![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Discord_CEuoogpt14.gif)
+
+After you speak, your voice will be played back to you through your selected output device.
+
+4. Adjust your Input Volume (mic volume) and Output Volume (speaker volume) as necessary.
+
+
+# Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
+
 
 # Join a Voice Channel
 
