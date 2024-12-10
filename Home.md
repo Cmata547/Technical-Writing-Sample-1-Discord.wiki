@@ -17,14 +17,15 @@ _Read time: 5 minutes_
 # What is Discord?
 Discord is a communication platform that allows users to create servers for text, voice, and video chats. It caters to communities, friends, and teams. It’s widely popular among gamers but supports diverse groups like study communities, businesses, and hobbyists.
 
-[Figure 1 Discord Interface](https://github.com/user-attachments/assets/5fa763c4-dfe3-4156-9b54-f0c835f7db5a)
+### Figure #1: Discord Interface
+
 ![Discord Interface](https://github.com/user-attachments/assets/5fa763c4-dfe3-4156-9b54-f0c835f7db5a)
+
 
 # How to Setup Your Mic and Speakers?
 
 1. Navigate to **User Settings**
-
-[Figure 2 User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
+### Figure 2 User Settings
 ![User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
 
 2. Click on **Voice & Video**
