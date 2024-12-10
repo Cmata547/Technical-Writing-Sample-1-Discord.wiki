@@ -71,9 +71,32 @@ Choose one of the options below to activate automatically while you speak or act
 ![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Voice%20Activity.png)
 
 4. Ensure your mic is turned on.
-5. Speak into your mic to test input sensitivity (mic sensitivity).
+5. Speak into your mic to test input sensitivity **(mic sensitivity)**.
+
+# Enable Push to Talk
+
+1. Navigate to **User Settings**([Figure 2](#Figure-2-User-Settings))
+2. Click on **Voice & Video** ([Figure 3](#Figure-3-User-Settings))
+3. Select **Push to Talk** under Input Mode.
+### Figure 8: Input Sensitivity
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Figure%208.png)
+### Figure 9: Push to Talk
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Push%20to%20talk.png)
+# Join a Voice Channel
+
+4. Hover over the keyboard icon located under the Shortcut section and click Edit Keybind. Then, press the key on your keyboard that you want to assign as your push-to-talk button. This key, also called a keybinding or shortcut, will need to be held down to activate your microphone while speaking.
+
+### Figure 10: Setting the ALT key as a keybinding or shortcut for Push to Talk.
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/10.png)
+
+5. Adjust the Push to Talk Release Delay bar as necessary. This bar indicates how long your mic remains activated after you stop pressing your keybind.
+
+### Figure 11: Push to Talk Release Delay
+![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/10.png)
+
+# Join a Voice Channel
+To join a voice channel you have to be part of a Discord server with a voice channel you have access to. Learn how to join servers [here](https://support.discord.com/hc/en-us/articles/360034842871-How-do-I-join-a-Server). Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
 
 # Additional Quick Toggles
 
-![image](https://github.com/Cmata547/Technical-Writing-Sample-1-Discord/blob/main/Push%20to%20talk.png)
-# Join a Voice Channel
+
