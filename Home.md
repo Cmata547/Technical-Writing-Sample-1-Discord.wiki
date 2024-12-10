@@ -22,7 +22,11 @@ Discord is a communication platform that allows users to create servers for text
 
 # How to Setup Your Mic and Speakers?
 
-Navigate to **User Settings**
+1. Navigate to **User Settings**
+
+[Figure 2 User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
+![User Settings](https://github.com/user-attachments/assets/32175bf2-81a7-46f4-834b-c8b9365330d7)
+
 
 # What is Discord Voice Chat?
 
