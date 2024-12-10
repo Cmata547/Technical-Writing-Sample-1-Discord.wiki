@@ -63,6 +63,10 @@ Choose one of the options below to activate automatically while you speak or act
 
 # Enable Voice Activity
 
+1. Navigate to **User Setting** ([Figure 2](#Figure-2-User-Settings))
+2. Click on **Voice & Video** ([Figure 3](#Figure-3-User-Settings))
+3. Select **Voice Activity** under Input Mode
+
 # Join a Voice Channel
 
 # Additional Quick Toggles
